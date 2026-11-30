@@ -1,0 +1,36 @@
+supplier_id,supplier_name,supplier_region,supplier_country,supplier_tier,quality_rating,active_flag
+S001,Supplier 01 Ltd,North,India,Strategic,3.07,False
+S002,Supplier 02 Ltd,South,United States,Preferred,3.1,True
+S003,Supplier 03 Ltd,East,Germany,Standard,3.48,True
+S004,Supplier 04 Ltd,West,United Kingdom,Standard,3.11,True
+S005,Supplier 05 Ltd,Central,Singapore,Standard,4.54,True
+S006,Supplier 06 Ltd,North,India,Standard,4.68,False
+S007,Supplier 07 Ltd,South,United States,Preferred,3.25,True
+S008,Supplier 08 Ltd,East,Germany,Strategic,4.49,True
+S009,Supplier 09 Ltd,West,United Kingdom,Strategic,3.31,True
+S010,Supplier 10 Ltd,Central,Singapore,Standard,3.39,True
+S011,Supplier 11 Ltd,North,India,Strategic,4.96,True
+S012,Supplier 12 Ltd,South,United States,Standard,3.11,True
+S013,Supplier 13 Ltd,East,Germany,Strategic,4.77,True
+S014,Supplier 14 Ltd,West,United Kingdom,Strategic,3.35,True
+S015,Supplier 15 Ltd,Central,Singapore,Standard,4.96,True
+S016,Supplier 16 Ltd,North,India,Strategic,4.57,True
+S017,Supplier 17 Ltd,South,United States,Standard,3.29,True
+S018,Supplier 18 Ltd,East,Germany,Preferred,3.6,True
+S019,Supplier 19 Ltd,West,United Kingdom,Preferred,4.3,True
+S020,Supplier 20 Ltd,Central,Singapore,Standard,3.3,True
+S021,Supplier 21 Ltd,North,India,Standard,3.95,True
+S022,Supplier 22 Ltd,South,United States,Preferred,3.27,True
+S023,Supplier 23 Ltd,East,Germany,Strategic,3.86,True
+S024,Supplier 24 Ltd,West,United Kingdom,Strategic,4.27,True
+S025,Supplier 25 Ltd,Central,Singapore,Strategic,3.44,True
+S026,Supplier 26 Ltd,North,India,Preferred,3.63,False
+S027,Supplier 27 Ltd,South,United States,Strategic,3.95,True
+S028,Supplier 28 Ltd,East,Germany,Preferred,4.14,True
+S029,Supplier 29 Ltd,West,United Kingdom,Preferred,4.3,True
+S030,Supplier 30 Ltd,Central,Singapore,Standard,3.63,True
+S031,Supplier 31 Ltd,North,India,Preferred,3.86,True
+S032,Supplier 32 Ltd,South,United States,Preferred,3.72,True
+S033,Supplier 33 Ltd,East,Germany,Standard,4.77,True
+S034,Supplier 34 Ltd,West,United Kingdom,Standard,4.01,True
+S035,Supplier 35 Ltd,Central,Singapore,Strategic,3.63,True

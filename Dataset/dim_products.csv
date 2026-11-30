@@ -1,0 +1,121 @@
+product_id,product_name,category,subcategory,unit_cost,list_price,lead_time_days_standard,active_flag
+P0001,Electronics Product 001,Electronics,Electronics Type 1,386.13,659.67,16,True
+P0002,Home Product 002,Home & Kitchen,Home & Kitchen Type 2,62.35,87.3,27,True
+P0003,Apparel Product 003,Apparel,Apparel Type 3,342.13,669.87,26,True
+P0004,Industrial Product 004,Industrial,Industrial Type 4,500.22,788.34,16,True
+P0005,Office Product 005,Office Supplies,Office Supplies Type 1,203.85,381.35,7,True
+P0006,Automotive Product 006,Automotive,Automotive Type 2,445.2,704.87,19,True
+P0007,Electronics Product 007,Electronics,Electronics Type 3,218.53,306.51,16,True
+P0008,Home Product 008,Home & Kitchen,Home & Kitchen Type 4,101.76,171.89,28,False
+P0009,Apparel Product 009,Apparel,Apparel Type 1,88.8,137.91,28,True
+P0010,Industrial Product 010,Industrial,Industrial Type 2,160.63,282.34,24,True
+P0011,Office Product 011,Office Supplies,Office Supplies Type 3,85.64,167.53,22,True
+P0012,Automotive Product 012,Automotive,Automotive Type 4,334.56,571.98,17,True
+P0013,Electronics Product 013,Electronics,Electronics Type 1,331.66,597.62,24,True
+P0014,Home Product 014,Home & Kitchen,Home & Kitchen Type 2,183.58,334.26,26,True
+P0015,Apparel Product 015,Apparel,Apparel Type 3,66.35,125.67,25,True
+P0016,Industrial Product 016,Industrial,Industrial Type 4,368.64,567.8,5,True
+P0017,Office Product 017,Office Supplies,Office Supplies Type 1,243.15,394.41,5,True
+P0018,Automotive Product 018,Automotive,Automotive Type 2,338.52,570.8,8,True
+P0019,Electronics Product 019,Electronics,Electronics Type 3,412.36,652.13,19,True
+P0020,Home Product 020,Home & Kitchen,Home & Kitchen Type 4,128.64,263.93,19,True
+P0021,Apparel Product 021,Apparel,Apparel Type 1,109.07,188.68,30,True
+P0022,Industrial Product 022,Industrial,Industrial Type 2,31.26,57.09,27,True
+P0023,Office Product 023,Office Supplies,Office Supplies Type 3,346.94,565.33,18,True
+P0024,Automotive Product 024,Automotive,Automotive Type 4,236.5,350.18,25,True
+P0025,Electronics Product 025,Electronics,Electronics Type 1,13.6,27.12,25,True
+P0026,Home Product 026,Home & Kitchen,Home & Kitchen Type 2,86.31,143.79,23,True
+P0027,Apparel Product 027,Apparel,Apparel Type 3,348.9,594.3,9,True
+P0028,Industrial Product 028,Industrial,Industrial Type 4,305.35,538.7,14,True
+P0029,Office Product 029,Office Supplies,Office Supplies Type 1,76.32,107.36,14,True
+P0030,Automotive Product 030,Automotive,Automotive Type 2,165.22,231.86,28,True
+P0031,Electronics Product 031,Electronics,Electronics Type 3,359.54,611.62,24,True
+P0032,Home Product 032,Home & Kitchen,Home & Kitchen Type 4,452.64,767.99,12,True
+P0033,Apparel Product 033,Apparel,Apparel Type 1,164.42,265.62,19,True
+P0034,Industrial Product 034,Industrial,Industrial Type 2,422.06,646.67,9,True
+P0035,Office Product 035,Office Supplies,Office Supplies Type 3,332.54,536.19,7,True
+P0036,Automotive Product 036,Automotive,Automotive Type 4,175.47,358.11,21,True
+P0037,Electronics Product 037,Electronics,Electronics Type 1,147.07,285.74,22,True
+P0038,Home Product 038,Home & Kitchen,Home & Kitchen Type 2,106.46,151.64,7,True
+P0039,Apparel Product 039,Apparel,Apparel Type 3,186.58,300.06,12,True
+P0040,Industrial Product 040,Industrial,Industrial Type 4,276.56,414.1,5,True
+P0041,Office Product 041,Office Supplies,Office Supplies Type 1,249.73,417.77,16,True
+P0042,Automotive Product 042,Automotive,Automotive Type 2,221.26,406.68,29,True
+P0043,Electronics Product 043,Electronics,Electronics Type 3,261.3,446.41,12,True
+P0044,Home Product 044,Home & Kitchen,Home & Kitchen Type 4,391.7,762.57,5,True
+P0045,Apparel Product 045,Apparel,Apparel Type 1,63.76,99.42,8,True
+P0046,Industrial Product 046,Industrial,Industrial Type 2,412.06,620.13,12,True
+P0047,Office Product 047,Office Supplies,Office Supplies Type 3,417.11,779.28,11,True
+P0048,Automotive Product 048,Automotive,Automotive Type 4,217.55,320.32,5,True
+P0049,Electronics Product 049,Electronics,Electronics Type 1,194.91,275.03,21,True
+P0050,Home Product 050,Home & Kitchen,Home & Kitchen Type 2,157.5,223.52,12,True
+P0051,Apparel Product 051,Apparel,Apparel Type 3,26.77,45.81,30,True
+P0052,Industrial Product 052,Industrial,Industrial Type 4,442.87,638.33,30,True
+P0053,Office Product 053,Office Supplies,Office Supplies Type 1,247.27,444.88,5,True
+P0054,Automotive Product 054,Automotive,Automotive Type 2,162.17,322.62,25,True
+P0055,Electronics Product 055,Electronics,Electronics Type 3,161.4,228.99,29,True
+P0056,Home Product 056,Home & Kitchen,Home & Kitchen Type 4,365.78,707.8,11,True
+P0057,Apparel Product 057,Apparel,Apparel Type 1,353.7,512.68,6,True
+P0058,Industrial Product 058,Industrial,Industrial Type 2,472.57,662.57,10,True
+P0059,Office Product 059,Office Supplies,Office Supplies Type 3,62.43,129.16,9,True
+P0060,Automotive Product 060,Automotive,Automotive Type 4,294.64,578.59,10,True
+P0061,Electronics Product 061,Electronics,Electronics Type 1,367.08,592.57,15,True
+P0062,Home Product 062,Home & Kitchen,Home & Kitchen Type 2,401.23,610.37,10,True
+P0063,Apparel Product 063,Apparel,Apparel Type 3,78.83,112.2,7,True
+P0064,Industrial Product 064,Industrial,Industrial Type 4,268.03,419.39,15,True
+P0065,Office Product 065,Office Supplies,Office Supplies Type 1,174.92,249.19,17,True
+P0066,Automotive Product 066,Automotive,Automotive Type 2,273.84,541.81,5,True
+P0067,Electronics Product 067,Electronics,Electronics Type 3,256.92,360.89,9,True
+P0068,Home Product 068,Home & Kitchen,Home & Kitchen Type 4,405.8,685.27,20,True
+P0069,Apparel Product 069,Apparel,Apparel Type 1,11.65,23.02,12,True
+P0070,Industrial Product 070,Industrial,Industrial Type 2,123.83,203.88,26,True
+P0071,Office Product 071,Office Supplies,Office Supplies Type 3,461.46,738.64,12,True
+P0072,Automotive Product 072,Automotive,Automotive Type 4,233.32,366.59,15,True
+P0073,Electronics Product 073,Electronics,Electronics Type 1,210.49,390.18,11,True
+P0074,Home Product 074,Home & Kitchen,Home & Kitchen Type 2,351.44,695.55,11,True
+P0075,Apparel Product 075,Apparel,Apparel Type 3,261.92,508.51,9,True
+P0076,Industrial Product 076,Industrial,Industrial Type 4,90.53,129.14,26,True
+P0077,Office Product 077,Office Supplies,Office Supplies Type 1,128.04,247.73,16,False
+P0078,Automotive Product 078,Automotive,Automotive Type 2,28.52,54.64,8,False
+P0079,Electronics Product 079,Electronics,Electronics Type 3,325.38,505.74,25,True
+P0080,Home Product 080,Home & Kitchen,Home & Kitchen Type 4,298.64,432.81,15,True
+P0081,Apparel Product 081,Apparel,Apparel Type 1,23.36,44.61,28,True
+P0082,Industrial Product 082,Industrial,Industrial Type 2,283.56,488.98,11,False
+P0083,Office Product 083,Office Supplies,Office Supplies Type 3,195.39,322.58,28,True
+P0084,Automotive Product 084,Automotive,Automotive Type 4,36.33,51.75,7,True
+P0085,Electronics Product 085,Electronics,Electronics Type 1,500.39,718.29,11,True
+P0086,Home Product 086,Home & Kitchen,Home & Kitchen Type 2,421.31,664.32,30,True
+P0087,Apparel Product 087,Apparel,Apparel Type 3,73.82,121.29,13,True
+P0088,Industrial Product 088,Industrial,Industrial Type 4,227.64,397.68,18,True
+P0089,Office Product 089,Office Supplies,Office Supplies Type 1,119.33,232.36,16,True
+P0090,Automotive Product 090,Automotive,Automotive Type 2,115.81,203.82,17,True
+P0091,Electronics Product 091,Electronics,Electronics Type 3,162.04,283.75,9,True
+P0092,Home Product 092,Home & Kitchen,Home & Kitchen Type 4,564.8,806.94,22,True
+P0093,Apparel Product 093,Apparel,Apparel Type 1,173.11,284.48,29,True
+P0094,Industrial Product 094,Industrial,Industrial Type 2,416.56,685.3,27,True
+P0095,Office Product 095,Office Supplies,Office Supplies Type 3,164.51,250.63,5,True
+P0096,Automotive Product 096,Automotive,Automotive Type 4,374.94,732.73,10,True
+P0097,Electronics Product 097,Electronics,Electronics Type 1,57.61,88.07,20,True
+P0098,Home Product 098,Home & Kitchen,Home & Kitchen Type 2,87.84,123.7,7,True
+P0099,Apparel Product 099,Apparel,Apparel Type 3,339.18,507.88,30,True
+P0100,Industrial Product 100,Industrial,Industrial Type 4,137.6,221.35,25,True
+P0101,Office Product 101,Office Supplies,Office Supplies Type 1,274.53,526.81,8,True
+P0102,Automotive Product 102,Automotive,Automotive Type 2,242.39,400.36,19,True
+P0103,Electronics Product 103,Electronics,Electronics Type 3,407.29,680.96,11,True
+P0104,Home Product 104,Home & Kitchen,Home & Kitchen Type 4,55.29,108.82,20,True
+P0105,Apparel Product 105,Apparel,Apparel Type 1,326.18,561.92,28,True
+P0106,Industrial Product 106,Industrial,Industrial Type 2,200.98,288.92,25,True
+P0107,Office Product 107,Office Supplies,Office Supplies Type 3,133.79,235.79,18,True
+P0108,Automotive Product 108,Automotive,Automotive Type 4,93.32,132.43,13,True
+P0109,Electronics Product 109,Electronics,Electronics Type 1,216.69,330.76,9,True
+P0110,Home Product 110,Home & Kitchen,Home & Kitchen Type 2,395.71,665.01,19,True
+P0111,Apparel Product 111,Apparel,Apparel Type 3,547.08,838.74,27,True
+P0112,Industrial Product 112,Industrial,Industrial Type 4,458.31,724.15,29,True
+P0113,Office Product 113,Office Supplies,Office Supplies Type 1,324.47,503.31,19,True
+P0114,Automotive Product 114,Automotive,Automotive Type 2,387.27,702.99,5,True
+P0115,Electronics Product 115,Electronics,Electronics Type 3,210.17,380.43,18,True
+P0116,Home Product 116,Home & Kitchen,Home & Kitchen Type 4,72.73,101.12,28,True
+P0117,Apparel Product 117,Apparel,Apparel Type 1,168.21,247.05,6,True
+P0118,Industrial Product 118,Industrial,Industrial Type 2,361.59,568.51,7,True
+P0119,Office Product 119,Office Supplies,Office Supplies Type 3,371.7,763.3,11,True
+P0120,Automotive Product 120,Automotive,Automotive Type 4,349.27,662.04,11,True

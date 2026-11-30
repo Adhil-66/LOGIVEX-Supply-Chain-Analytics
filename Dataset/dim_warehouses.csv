@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,region,country,capacity_units,warehouse_type
+W01,Delhi Distribution Centre,Delhi,North,India,43595,Fulfilment Centre
+W02,Chennai Distribution Centre,Chennai,South,India,33812,Regional DC
+W03,Guwahati Distribution Centre,Guwahati,East,India,21707,Regional DC
+W04,Mumbai Distribution Centre,Mumbai,West,India,20305,Cross-dock
+W05,Nagpur Distribution Centre,Nagpur,Central,India,44943,Cross-dock
+W06,Chandigarh Distribution Centre,Chandigarh,North,India,19778,Regional DC
+W07,Bengaluru Distribution Centre,Bengaluru,South,India,26979,Fulfilment Centre
+W08,Bhubaneswar Distribution Centre,Bhubaneswar,East,India,28692,Fulfilment Centre
