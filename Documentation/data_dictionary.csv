@@ -1,0 +1,79 @@
+file,column,data_type,description
+orders.csv,order_id,Text,Sales order identifier; repeats when an order has multiple lines (in this generated file each row is one line).
+orders.csv,order_line_id,Text,Unique sales order line key; primary key for this fact table.
+orders.csv,order_date,Date,Date the customer order was placed.
+orders.csv,customer_id,Text,Foreign key to dim_customers.
+orders.csv,product_id,Text,Foreign key to dim_products.
+orders.csv,warehouse_id,Text,Fulfilment warehouse foreign key.
+orders.csv,quantity,Whole number,Units ordered.
+orders.csv,unit_selling_price,Decimal,Selling price per unit before discount.
+orders.csv,discount_pct,Decimal,"Discount fraction, e.g. 0.10 = 10%."
+orders.csv,gross_sales,Decimal,quantity × unit_selling_price.
+orders.csv,discount_amount,Decimal,gross_sales × discount_pct.
+orders.csv,net_sales,Decimal,gross_sales − discount_amount.
+orders.csv,order_status,Text,"Delivered, Shipped, Processing, or Cancelled."
+shipments.csv,shipment_id,Text,Unique shipment identifier.
+shipments.csv,order_line_id,Text,Foreign key to orders; one shipment row per non-cancelled order line.
+shipments.csv,ship_date,Date,Date shipment left warehouse.
+shipments.csv,promised_delivery_date,Date,Promised customer delivery date.
+shipments.csv,actual_delivery_date,Date,Generated actual delivery date.
+shipments.csv,carrier,Text,Synthetic carrier label.
+shipments.csv,shipping_mode,Text,"Road, Air, Rail, or Sea."
+shipments.csv,shipping_cost,Decimal,Generated shipment cost.
+shipments.csv,shipment_status,Text,"On Time or Late, based on actual vs promised date."
+inventory_snapshots.csv,inventory_snapshot_id,Text,Unique monthly inventory snapshot key.
+inventory_snapshots.csv,snapshot_date,Date,"First day of each month, 2016–2025."
+inventory_snapshots.csv,warehouse_id,Text,Foreign key to dim_warehouses.
+inventory_snapshots.csv,product_id,Text,Foreign key to dim_products.
+inventory_snapshots.csv,on_hand_units,Whole number,Physical units on hand at snapshot date.
+inventory_snapshots.csv,reserved_units,Whole number,Units reserved against demand.
+inventory_snapshots.csv,reorder_point_units,Whole number,Generated reorder threshold.
+inventory_snapshots.csv,unit_cost,Decimal,Product cost used to value stock.
+inventory_snapshots.csv,available_units,Whole number,on_hand_units − reserved_units.
+procurement_lines.csv,po_line_id,Text,Unique purchase order line key; primary key.
+procurement_lines.csv,po_id,Text,Purchase order identifier.
+procurement_lines.csv,po_date,Date,Date purchase order was raised.
+procurement_lines.csv,supplier_id,Text,Foreign key to dim_suppliers.
+procurement_lines.csv,product_id,Text,Foreign key to dim_products.
+procurement_lines.csv,warehouse_id,Text,Receiving warehouse foreign key.
+procurement_lines.csv,quantity_ordered,Whole number,Units ordered from supplier.
+procurement_lines.csv,unit_purchase_cost,Decimal,Purchase cost per unit.
+procurement_lines.csv,expected_receipt_date,Date,Expected receipt date based on product standard lead time.
+procurement_lines.csv,actual_receipt_date,Date,Generated actual receipt date; blank for open POs.
+procurement_lines.csv,po_status,Text,Received or Open.
+procurement_lines.csv,purchase_order_value,Decimal,quantity_ordered × unit_purchase_cost.
+dim_products.csv,product_id,object,Product attributes; product_id is primary key.
+dim_products.csv,product_name,object,Product attributes; product_id is primary key.
+dim_products.csv,category,object,Product attributes; product_id is primary key.
+dim_products.csv,subcategory,object,Product attributes; product_id is primary key.
+dim_products.csv,unit_cost,float64,Product attributes; product_id is primary key.
+dim_products.csv,list_price,float64,Product attributes; product_id is primary key.
+dim_products.csv,lead_time_days_standard,int64,Product attributes; product_id is primary key.
+dim_products.csv,active_flag,bool,Product attributes; product_id is primary key.
+dim_suppliers.csv,supplier_id,object,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,supplier_name,object,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,supplier_region,object,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,supplier_country,object,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,supplier_tier,object,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,quality_rating,float64,Supplier attributes; supplier_id is primary key.
+dim_suppliers.csv,active_flag,bool,Supplier attributes; supplier_id is primary key.
+dim_warehouses.csv,warehouse_id,object,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,warehouse_name,object,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,city,object,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,region,object,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,country,object,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,capacity_units,int64,Warehouse attributes; warehouse_id is primary key.
+dim_warehouses.csv,warehouse_type,object,Warehouse attributes; warehouse_id is primary key.
+dim_customers.csv,customer_id,object,Customer attributes; customer_id is primary key.
+dim_customers.csv,customer_segment,object,Customer attributes; customer_id is primary key.
+dim_customers.csv,customer_region,object,Customer attributes; customer_id is primary key.
+dim_customers.csv,customer_city,object,Customer attributes; customer_id is primary key.
+dim_customers.csv,customer_since_date,object,Customer attributes; customer_id is primary key.
+dim_date.csv,date,object,Calendar dimension; date is primary key.
+dim_date.csv,year,int32,Calendar dimension; date is primary key.
+dim_date.csv,quarter,object,Calendar dimension; date is primary key.
+dim_date.csv,month_number,int32,Calendar dimension; date is primary key.
+dim_date.csv,month_name,object,Calendar dimension; date is primary key.
+dim_date.csv,year_month,object,Calendar dimension; date is primary key.
+dim_date.csv,week_number,int64,Calendar dimension; date is primary key.
+dim_date.csv,day_name,object,Calendar dimension; date is primary key.

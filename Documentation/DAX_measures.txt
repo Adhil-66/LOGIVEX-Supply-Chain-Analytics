@@ -1,0 +1,149 @@
+-- SUPPLY CHAIN & LOGISTICS ANALYTICS
+-- Assumed model: Orders, Shipments, Inventory_Snapshots, Procurement_Lines
+-- Dimensions: Date, Products, Customers, Warehouses, Suppliers
+-- Use single-direction 1:* relationships from dimensions to facts.
+-- Rename imported tables to match the names below, or adjust references.
+
+-- SALES / ORDER MEASURES
+Total Orders =
+DISTINCTCOUNT ( Orders[order_id] )
+
+Order Lines =
+DISTINCTCOUNT ( Orders[order_line_id] )
+
+Units Ordered =
+SUM ( Orders[quantity] )
+
+Gross Sales =
+SUM ( Orders[gross_sales] )
+
+Discount Amount =
+SUM ( Orders[discount_amount] )
+
+Net Sales =
+SUM ( Orders[net_sales] )
+
+Average Order Value =
+DIVIDE ( [Net Sales], [Total Orders] )
+
+Cancelled Order Lines =
+CALCULATE ( [Order Lines], Orders[order_status] = "Cancelled" )
+
+Cancellation Rate =
+DIVIDE ( [Cancelled Order Lines], [Order Lines] )
+
+-- LOGISTICS / DELIVERY
+Total Shipments =
+DISTINCTCOUNT ( Shipments[shipment_id] )
+
+On-Time Shipments =
+CALCULATE ( [Total Shipments], Shipments[shipment_status] = "On Time" )
+
+Late Shipments =
+CALCULATE ( [Total Shipments], Shipments[shipment_status] = "Late" )
+
+On-Time Delivery % =
+DIVIDE ( [On-Time Shipments], [Total Shipments] )
+
+Average Transit Days =
+AVERAGEX (
+    Shipments,
+    DATEDIFF ( Shipments[ship_date], Shipments[actual_delivery_date], DAY )
+)
+
+Average Delivery Delay Days =
+AVERAGEX (
+    FILTER ( Shipments, Shipments[shipment_status] = "Late" ),
+    DATEDIFF ( Shipments[promised_delivery_date], Shipments[actual_delivery_date], DAY )
+)
+
+Total Shipping Cost =
+SUM ( Shipments[shipping_cost] )
+
+Shipping Cost per Shipment =
+DIVIDE ( [Total Shipping Cost], [Total Shipments] )
+
+-- INVENTORY (snapshot measures: use latest snapshot date in the current filter context)
+Latest Snapshot Date =
+MAX ( Inventory_Snapshots[snapshot_date] )
+
+On-Hand Units (Latest Snapshot) =
+VAR LatestDate = [Latest Snapshot Date]
+RETURN
+    CALCULATE (
+        SUM ( Inventory_Snapshots[on_hand_units] ),
+        Inventory_Snapshots[snapshot_date] = LatestDate
+    )
+
+Available Units (Latest Snapshot) =
+VAR LatestDate = [Latest Snapshot Date]
+RETURN
+    CALCULATE (
+        SUM ( Inventory_Snapshots[available_units] ),
+        Inventory_Snapshots[snapshot_date] = LatestDate
+    )
+
+Inventory Value (Latest Snapshot) =
+VAR LatestDate = [Latest Snapshot Date]
+RETURN
+    CALCULATE (
+        SUMX (
+            Inventory_Snapshots,
+            Inventory_Snapshots[on_hand_units] * Inventory_Snapshots[unit_cost]
+        ),
+        Inventory_Snapshots[snapshot_date] = LatestDate
+    )
+
+SKUs Below Reorder Point (Latest Snapshot) =
+VAR LatestDate = [Latest Snapshot Date]
+RETURN
+    CALCULATE (
+        COUNTROWS (
+            FILTER (
+                Inventory_Snapshots,
+                Inventory_Snapshots[available_units] < Inventory_Snapshots[reorder_point_units]
+            )
+        ),
+        Inventory_Snapshots[snapshot_date] = LatestDate
+    )
+
+-- PROCUREMENT
+Purchase Order Lines =
+DISTINCTCOUNT ( Procurement_Lines[po_line_id] )
+
+Purchase Order Value =
+SUM ( Procurement_Lines[purchase_order_value] )
+
+Units Purchased =
+SUM ( Procurement_Lines[quantity_ordered] )
+
+Received PO Lines =
+CALCULATE ( [Purchase Order Lines], Procurement_Lines[po_status] = "Received" )
+
+Supplier On-Time Receipts =
+CALCULATE (
+    [Received PO Lines],
+    FILTER (
+        Procurement_Lines,
+        Procurement_Lines[actual_receipt_date] <= Procurement_Lines[expected_receipt_date]
+    )
+)
+
+Supplier On-Time Receipt % =
+DIVIDE ( [Supplier On-Time Receipts], [Received PO Lines] )
+
+Average Supplier Lead Time Days =
+AVERAGEX (
+    FILTER ( Procurement_Lines, NOT ISBLANK ( Procurement_Lines[actual_receipt_date] ) ),
+    DATEDIFF ( Procurement_Lines[po_date], Procurement_Lines[actual_receipt_date], DAY )
+)
+
+-- TIME INTELLIGENCE (requires active Date[date] -> Orders[order_date])
+Net Sales Previous Year =
+CALCULATE ( [Net Sales], SAMEPERIODLASTYEAR ( 'Date'[date] ) )
+
+Net Sales YoY Change =
+[Net Sales] - [Net Sales Previous Year]
+
+Net Sales YoY % =
+DIVIDE ( [Net Sales YoY Change], [Net Sales Previous Year] )
